@@ -1,0 +1,63 @@
+# CUSTOMER CHURN PREDICTION – FINAL REPORT
+## 1. Problem Statement
+The objective of this project is to predict whether a telecom customer is likely to leave the company. Machine Learning helps identify customers who may churn so the company can take preventive actions.
+
+## 2. Dataset Description
+The IBM Telco Customer Churn dataset was used. It contains customer information such as:
+- Customer demographics
+- Tenure
+- Internet and phone services
+- Contract type
+- Monthly and total charges
+- Churn status
+
+The target variable is `Churn`.
+
+## 3. Methodology
+- Performed data cleaning and exploratory data analysis.
+- Created new features such as tenure groups, spend per month and service count.
+- Applied preprocessing using ColumnTransformer and Pipeline.
+- Trained and compared classification models.
+- Selected the best-performing model.
+- Evaluated the final model on the held-out test dataset.
+- Saved the trained model using Joblib.
+- Created `predict_new.py` to predict churn for new customers.
+
+## 4. Model Evaluation Results
+
+Final selected model: XGBoost
+
+ROC-AUC Score: 0.8467
+
+F1 Score: 0.6322
+
+Confusion Matrix:
+
+```text
+[[760 275]
+ [ 74 300]]
+```
+
+The model achieved a ROC-AUC score of 0.8467, indicating good ability to distinguish between customers who churn and those who do not.
+
+The F1 score was 0.6322, balancing precision and recall.
+
+The model correctly identified 300 customers who churned and 760 customers who did not churn.
+
+New customer predictions were successfully generated and saved in `predictions.csv` using the trained model.
+
+## 5. Limitations
+- Predictions depend on the quality of the training dataset.
+- Customer behavior can change over time.
+- The model may produce incorrect predictions.
+- Predictions do not guarantee that a customer will leave.
+
+## 6. Business Recommendations
+- Identify customers with high churn probabilities.
+- Provide special offers and retention discounts.
+- Improve customer support and service quality.
+- Monitor customer satisfaction regularly.
+- Retrain the model periodically using updated customer data.
+
+## Conclusion
+The project demonstrates how Machine Learning can help predict customer churn. The trained model can support telecom companies in identifying high-risk customers and improving customer retention.

@@ -1,0 +1,37 @@
+Feature,Importance
+tenure,0.14901635825089285
+Contract_Two year,0.02878449358590529
+InternetService_Fiber optic,0.016065147495759713
+Contract_One year,0.010109185190332659
+service_count,0.007304852043656755
+MultipleLines_Yes,0.004783737259550502
+PaperlessBilling_Yes,0.0039029725942128315
+PaymentMethod_Electronic check,0.0038250235745954284
+OnlineSecurity_Yes,0.0030896254810873027
+TotalCharges,0.0030755925027802222
+PhoneService_Yes,0.0026617947182670707
+MonthlyCharges,0.0024573334162921734
+StreamingMovies_Yes,0.0021974405032693842
+TechSupport_Yes,0.002122535104666756
+tenure_group_Very Long,0.00204138085583927
+tenure_group_Medium,0.001833579651157861
+StreamingTV_Yes,0.0016959972074102787
+Dependents_Yes,0.0009278465196192279
+avg_charge_per_month,0.0009227558614618806
+tenure_group_Long,0.0004522336003369339
+SeniorCitizen,0.0003300578045579705
+OnlineBackup_Yes,0.00025474838546679646
+MultipleLines_No phone service,0.00011387990841123703
+DeviceProtection_Yes,8.920772390204797e-05
+PaymentMethod_Credit card (automatic),7.334318604623746e-05
+has_family,5.510839465679614e-05
+PaymentMethod_Mailed check,5.279201052169983e-05
+gender_Male,3.337209236553562e-05
+OnlineSecurity_No internet service,3.326435356850362e-05
+DeviceProtection_No internet service,3.326435356850362e-05
+InternetService_No,3.326435356850362e-05
+OnlineBackup_No internet service,3.326435356850362e-05
+TechSupport_No internet service,3.326435356850362e-05
+StreamingMovies_No internet service,3.326435356850362e-05
+StreamingTV_No internet service,3.326435356850362e-05
+Partner_Yes,2.451057631362256e-05
